@@ -7,7 +7,7 @@
 <h4 align="center"> 🥇 Since I hung up my spikes as a professional triple jumper 🏃🏾‍♀️ I have even more time to spend learning, creating and building 🆒 things 🎆. 🛑 Don't get it twisted I'm still 🏋🏾‍♀️ (and probably "can beat you in a race" and "squat more than you") #TeamFit4life</h4> -->
 
 - 🌱 I’m currently learning more about ** Full Agentic AI security **
-- 🔭 I’m currently working on **several client applications ready to 🚀**
+- 🔭 I’m currently working on **helping clients win the AI race 🚀**
 - 👩🏾‍💻 Accepting new freelance clients. **Go to my [website](https://pascaledelaunay.netlify.app/) to book a consultation**
 - 👀 I’m looking to collaborate on **Software Engineering and Next-Gen Technology Projects**
 - 📬 Reach me: **pdelauna@gmail.com**
