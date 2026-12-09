@@ -9,7 +9,7 @@
 - 🌱 I’m currently learning more about ** Full Agentic AI security **
 - 🔭 I’m currently working on **helping clients win the AI race 🚀**
 - 👩🏾‍💻 Accepting new freelance clients. **Go to my [website](https://pascaledelaunay.netlify.app/) to book a consultation**
-- 👀 I’m looking to collaborate on **Software Engineering and Next-Gen Technology Projects**
+- 👀 I’m looking to collaborate on **Next-Gen Technology Projects**
 - 📬 Reach me: **pdelauna@gmail.com**
 
  - 💬 Ask me about **Software Engineering, Architecting Solutions,Sports, Competing, Leadership, Systems Engineering, techologies like Cybersecurity, AI or Collaboration**
