@@ -14,7 +14,7 @@
 
  - 💬 Ask me about **Software Engineering, Architecting Solutions,Sports, Competing, Leadership, Systems Engineering, techologies like Cybersecurity, AI or Collaboration**
 
-- ⚡ Fun fact **when I'm not doing technology I'm making technology more accessible to under-served countries with my non-profit [Connect and Elevate ](https://connectandelevate.org/). If you want to ❤️ volunteer your expertise for one of our STEM programs let me know**
+- ⚡ Fun fact **when I'm working in tech I'm making tech more accessible to under-served countries with my non-profit [Connect and Elevate ](https://connectandelevate.org/). If you want to ❤️ volunteer your expertise for one of our STEM programs let me know**
 
 
 <!-- ### Technical Skills -->
