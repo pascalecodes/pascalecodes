@@ -8,7 +8,7 @@
 
 - 🌱 I’m currently learning more about **Full Agentic AI security**
 - 🔭 I’m currently working on **helping clients win the AI race 🚀**
-- 👩🏾‍💻 Accepting new freelance clients. **Go to my [website](https://pascaledelaunay.netlify.app/) to book a consultation**
+- 👩🏾‍💻 Accepting new freelance clients. **Book a consultation on my [website](https://pascaledelaunay.netlify.app/)**
 - 👀 I’m looking to collaborate on **Next-Gen Technology Projects**
 - 📬 Reach me: **pdelauna@gmail.com**
 
