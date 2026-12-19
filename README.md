@@ -12,9 +12,9 @@
 - 👀 I’m looking to collaborate on **Next-Gen Technology Projects**
 - 📬 Reach me: **pdelauna@gmail.com**
 
- - 💬 Ask me about **Solution Engineering, Software Engineering, Sports, Competing, Leadership,Cybersecurity, or AI**
+ - 💬 Ask me about **Solution Engineering, Software Engineering, Sports, Competing, Leadership, Cybersecurity, or AI**
 
-- ⚡ Fun fact--> **when I'm not working in tech I'm making tech more accessible to under-served countries with my non-profit [Connect and Elevate ](https://connectandelevate.org/). If you want to ❤️ volunteer your expertise for one of our STEM programs let me know**
+- ⚡ Fun fact--> **When I'm not working in tech I'm making tech more accessible to under-served countries with my non-profit [Connect and Elevate ](https://connectandelevate.org/). If you want to ❤️ volunteer your expertise for one of our STEM programs let me know**
 
 
 <!-- ### Technical Skills -->
